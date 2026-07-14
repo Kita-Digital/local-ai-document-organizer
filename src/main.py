@@ -3,7 +3,7 @@ Local AI Document Organizer
 
 A privacy-first PDF organizer using local LLMs (LM Studio compatible).
 
-Author: Your Name
+Author: Kita Digital
 License: MIT
 """
 
